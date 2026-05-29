@@ -1,4 +1,4 @@
-# DTS Developer Challenge Frontend
+# Caseworker Frontend
 
 This React frontend connects to the backend API and allows caseworkers to create, view, update, and delete tasks.
 
